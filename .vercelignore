@@ -1,0 +1,13 @@
+.env
+.env.*
+.git
+.gitignore
+.vercel
+index.html
+node_modules
+tests
+database/*.sqlite
+storage/logs/*
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
